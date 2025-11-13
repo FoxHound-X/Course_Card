@@ -3,7 +3,6 @@
 </div>
 
 <br>
-<br>
 <h1 align="center">Course Card Widget</h1>
 
 <p align="center">
@@ -12,6 +11,7 @@ A simple and elegant <b>Flutter widget</b> template designed to help you build c
 Easily integrate, customize, and enhance your app UI with minimal code.
 </p>
 
+<br>
 <br>
 <br>
 
@@ -68,7 +68,7 @@ git clone https://github.com/FoxHound-X/Course_Card
 
 | Version | Description | Release Date |
 |----------|--------------|---------------|
-| [v0.1.0](https://github.com/FoxHound-X/Course_Card/releases/tag/v0.1.0) | First Release | 31 Nov 2025 |
+| [v0.1.0](https://github.com/FoxHound-X/Course_Card/releases/tag/v0.1.0) | First Release | 13 Nov 2025 |
 
 ---
 <br>
